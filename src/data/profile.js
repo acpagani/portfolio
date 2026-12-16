@@ -10,7 +10,11 @@ export const profile = {
   githubUser: "acpagani",
   linkedin: "https://www.linkedin.com/in/arthur-pagani/",
   siteUrl: "https://me-acp.vercel.app/",
-  resume: "/assets/docs/curriculo.pdf",
+  /** Um PDF por idioma; a chave é o `lang` ativo. */
+  resume: {
+    pt: "/assets/docs/curriculo.pdf",
+    en: "/assets/docs/resume.pdf",
+  },
 };
 
 /** Linhas da cena do motor. `segment` é chave de t.engine.segments. */
@@ -45,13 +49,13 @@ export const experiences = [
 ];
 
 export const education = {
-  school: "FIAP — Faculdade de Informática e Administração Paulista",
-  period: "2024 — 2027",
+  school: "FIAP, Faculdade de Informática e Administração Paulista",
+  period: "2024 - 2027",
 };
 
 /** `status` é chave de t.about.certStatus. */
 export const certifications = [
-  { name: "CS50x — Introduction to Computer Science", org: "Harvard Online" },
+  { name: "CS50x: Introduction to Computer Science", org: "Harvard Online" },
   { name: "Big Data & Analytics", org: "FIAP" },
   { name: "Business Management & IT Services", org: "FIAP", status: "inProgress" },
   { name: "Design Thinking", org: "FIAP" },

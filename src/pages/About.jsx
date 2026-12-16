@@ -14,7 +14,7 @@ const calendarTheme = {
 
 export default function About() {
   const reduce = useReducedMotion();
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const a = t.about;
 
   return (
@@ -42,7 +42,7 @@ export default function About() {
           ))}
 
           <Reveal delay={0.14} className="flex flex-wrap gap-3 pt-2">
-            <Action href={profile.resume} download variant="primary">
+            <Action href={profile.resume[lang]} download variant="primary">
               {t.common.downloadResume}
             </Action>
             <Action to="/contact" variant="ghost">

@@ -42,8 +42,12 @@ export default function ProjectDetails() {
         <Reveal className="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[0.65rem] uppercase tracking-label text-muted">
           <span className="text-azure">{t.kinds[project.kind]}</span>
           <span aria-hidden="true" className="h-px w-6 bg-lineStrong" />
-          <span>{project.year}</span>
-          <span aria-hidden="true" className="h-px w-6 bg-lineStrong" />
+          {project.year && (
+            <>
+              <span>{project.year}</span>
+              <span aria-hidden="true" className="h-px w-6 bg-lineStrong" />
+            </>
+          )}
           <span>{project.role}</span>
         </Reveal>
 

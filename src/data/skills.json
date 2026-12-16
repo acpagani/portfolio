@@ -3,6 +3,7 @@
   { "id": 9, "skillName": "Python", "skillCategory": "Dados & Cloud", "core": true, "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" },
   { "id": 20, "skillName": "AWS", "skillCategory": "Dados & Cloud", "level": "Glue · Step Functions · S3", "core": true, "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
   { "id": 26, "skillName": "PySpark", "skillCategory": "Dados & Cloud", "core": true, "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" },
+  { "id": 33, "skillName": "dbt", "skillCategory": "Dados & Cloud", "level": "Em estudo", "skillIcon": "", "en": { "level": "Learning" } },
   { "id": 21, "skillName": "Oracle", "skillCategory": "Dados & Cloud", "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" },
   { "id": 27, "skillName": "PostgreSQL", "skillCategory": "Dados & Cloud", "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" },
   { "id": 17, "skillName": "MongoDB", "skillCategory": "Dados & Cloud", "skillIcon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" },

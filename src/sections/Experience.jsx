@@ -85,7 +85,7 @@ export default function Experience() {
                     {xp.company}
                   </h3>
                   <span className="font-mono text-[0.68rem] uppercase tracking-label text-azure">
-                    {xp.start} — {xp.end ?? t.experience.present}
+                    {xp.start} - {xp.end ?? t.experience.present}
                   </span>
                 </div>
 

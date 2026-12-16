@@ -37,7 +37,8 @@ export default function ProjectCard({ project, index }) {
       <div className="flex flex-1 flex-col gap-3 p-5">
         <div className="flex items-center justify-between font-mono text-[0.62rem] uppercase tracking-label text-muted">
           <span>
-            {String(index + 1).padStart(2, "0")} · {project.year}
+            {String(index + 1).padStart(2, "0")}
+            {project.year && ` · ${project.year}`}
           </span>
           <span className="text-azure/80">{t.kinds[project.kind]}</span>
         </div>

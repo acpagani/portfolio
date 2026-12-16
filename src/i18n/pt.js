@@ -7,14 +7,14 @@ const pt = {
   locale: "pt-BR",
 
   meta: {
-    title: "Arthur Cotrick Pagani — Analista de CRM",
+    title: "Arthur Cotrick Pagani | Analista de CRM",
     description:
-      "Arthur Cotrick Pagani — Analista de CRM no Itaú. Desenho as regras de priorização que decidem quais clientes o time comercial aborda, e em que ordem.",
+      "Arthur Cotrick Pagani, Analista de CRM no Itaú. Desenho as regras de priorização que decidem quais clientes o time comercial aborda, e em que ordem.",
   },
 
   a11y: {
     skip: "Pular para o conteúdo",
-    home: "Arthur Cotrick Pagani — início",
+    home: "Arthur Cotrick Pagani, início",
     mainNav: "Principal",
     footerNav: "Rodapé",
     openMenu: "Abrir menu",
@@ -43,7 +43,7 @@ const pt = {
   location: "Jardim Bonfiglioli · Butantã, SP",
   phone: "(11) 94749-8366",
   objective:
-    "Tenho interesse em oportunidades em planejamento estratégico, planejamento comercial e CRM, onde a decisão de negócio é sustentada por dados, e não apenas reportada por eles.",
+    "Meu foco é CRM, planejamento comercial e planejamento estratégico, onde a decisão de negócio é sustentada por dados, e não apenas reportada por eles. Também tenho interesse em ciência de dados e analytics engineering.",
 
   hero: {
     eyebrow: "Analista de CRM · Itaú Unibanco",
@@ -65,7 +65,7 @@ const pt = {
     kicker: "Posição",
     title: "Relatório não é decisão.",
     body:
-      "Dado que só descreve o passado é caro e confortável. O que muda o número é a regra que entra em produção e reordena o dia de quem vende. É nesse ponto — entre a área de negócio e a query — que eu trabalho.",
+      "Dado que só descreve o passado é caro e confortável. O que muda o número é a regra que entra em produção e reordena o dia de quem vende. É nesse ponto, entre a área de negócio e a query, que eu trabalho.",
     points: [
       {
         title: "A regra vem antes do dashboard",
@@ -75,7 +75,7 @@ const pt = {
       {
         title: "Critério se negocia, não se chuta",
         text:
-          "Peso de recência, potencial de receita, risco, cobertura. Cada corte desses é uma conversa com quem responde pela carteira — e vira cláusula de SQL só depois de acordado.",
+          "Peso de recência, potencial de receita, risco, cobertura. Cada corte desses é uma conversa com quem responde pela carteira, e vira cláusula de SQL só depois de acordado.",
       },
       {
         title: "Ponta a ponta, ou não é meu",
@@ -92,7 +92,7 @@ const pt = {
       {
         title: "Carteira crua",
         text:
-          "Milhares de CNPJs chegam sem hierarquia nenhuma. Todo cliente parece igualmente urgente — que é o mesmo que dizer que nenhum é.",
+          "Milhares de CNPJs chegam sem hierarquia nenhuma. Todo cliente parece igualmente urgente, que é o mesmo que dizer que nenhum é.",
       },
       {
         title: "A regra entra",
@@ -154,7 +154,7 @@ const pt = {
     kicker: "Trabalho",
     title: "Quatro problemas de ordenar coisas",
     lede:
-      "Pós-venda, patrimônio, órbita, laboratório. Muda o domínio, permanece a pergunta: o que merece atenção primeiro?",
+      "Pós-venda, patrimônio, clima espacial, laboratório. Muda o domínio, permanece a pergunta: o que merece atenção primeiro?",
   },
 
   toolbox: {
@@ -180,13 +180,14 @@ const pt = {
     kicker: "Trajetória",
     title: "Comecei querendo construir telas. Fiquei pela decisão por trás delas.",
     paragraphs: [
-      "Entrei em programação aos 14 anos, por um curso de Python, e passei os anos seguintes construindo aplicação: front-end, back-end, API, banco. Foi um bom caminho — mas em algum momento ficou claro que a parte que me segurava acordado não era a interface, e sim a regra que decidia o que ela deveria mostrar primeiro.",
-      "Hoje, no Itaú, esse é literalmente o trabalho: modelar em SQL, orquestrar em Python e negociar com as áreas de negócio o critério que vai definir a ordem de abordagem de uma carteira PJ inteira. É uma posição de fronteira — metade engenharia, metade conversa — e é exatamente onde eu quero estar.",
-      "Fora do horário, mantenho projetos próprios de dados sobre mercado financeiro, participo de projetos voluntários e jogo tênis nos fins de semana — em geral mal, mas com convicção.",
+      "Entrei em programação aos 14 anos, por um curso de Python, e passei os anos seguintes construindo aplicação: front-end, back-end, API, banco. Foi um bom caminho, mas em algum momento ficou claro que a parte que me segurava acordado não era a interface, e sim a regra que decidia o que ela deveria mostrar primeiro.",
+      "Hoje, no Itaú, esse é literalmente o trabalho: modelar em SQL, orquestrar em Python e negociar com as áreas de negócio o critério que vai definir a ordem de abordagem de uma carteira PJ inteira. É uma posição de fronteira, metade engenharia e metade conversa, e é exatamente onde eu quero estar.",
+      "Esse perfil híbrido também me aproxima de ciência de dados e analytics engineering. Não são o meu foco, mas são áreas que estudo e por onde transito bem: modelar a base, testar uma hipótese e explicar o resultado para quem vai decidir com ele.",
+      "Fora do horário, mantenho projetos próprios de dados sobre mercado financeiro e jogo tênis nos fins de semana, em geral mal, mas com convicção. Também participo da Impactação Social: todo mês montamos e entregamos cestas básicas para famílias em necessidade.",
     ],
     educationLabel: "Formação",
     course: "Engenharia de Software",
-    semester: "6º semestre",
+    semester: "7º semestre",
     languagesLabel: "Idiomas",
     languages: { pt: "Português", en: "Inglês", fr: "Francês" },
     levels: { native: "Nativo", advanced: "Avançado", basic: "Básico" },
@@ -213,7 +214,7 @@ const pt = {
     all: "Tudo",
     sortLabel: "Ordem",
     sortGroup: "Ordenar projetos",
-    sorts: { recent: "Recentes", az: "A–Z" },
+    sorts: { recent: "Recentes", az: "A-Z" },
     listTitle: "Lista de projetos",
     count: (n) => (n === 1 ? "1 projeto exibido" : `${n} projetos exibidos`),
     empty: "Nada por aqui com esse filtro.",
@@ -234,7 +235,7 @@ const pt = {
       prev: "Imagem anterior",
       next: "Próxima imagem",
       goTo: (i) => `Ir para a imagem ${i}`,
-      alt: (name, i, n) => `${name} — imagem ${i} de ${n}`,
+      alt: (name, i, n) => `${name}, imagem ${i} de ${n}`,
     },
   },
 
@@ -251,13 +252,13 @@ const pt = {
     errors: {
       name: "Preciso saber com quem estou falando.",
       email: "Esse e-mail não parece válido.",
-      message: "Escreva ao menos uma frase — prometo ler.",
+      message: "Escreva ao menos uma frase. Prometo ler.",
     },
     send: "Enviar mensagem",
     sending: "Enviando",
     copy: "Copiar e-mail",
     copied: "E-mail copiado",
-    sent: "Mensagem enviada. Respondo assim que der — normalmente no mesmo dia.",
+    sent: "Mensagem enviada. Respondo assim que der, normalmente no mesmo dia.",
     failed: "Algo falhou no envio. Me chame direto em",
     baseLabel: "Base",
     remote: "Aberto a remoto e híbrido",

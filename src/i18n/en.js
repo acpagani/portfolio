@@ -5,14 +5,14 @@ const en = {
   locale: "en",
 
   meta: {
-    title: "Arthur Cotrick Pagani — CRM Analyst",
+    title: "Arthur Cotrick Pagani | CRM Analyst",
     description:
-      "Arthur Cotrick Pagani — CRM Analyst at Itaú. I design the prioritization rules that decide which clients the sales team approaches, and in what order.",
+      "Arthur Cotrick Pagani, CRM Analyst at Itaú. I design the prioritization rules that decide which clients the sales team approaches, and in what order.",
   },
 
   a11y: {
     skip: "Skip to content",
-    home: "Arthur Cotrick Pagani — home",
+    home: "Arthur Cotrick Pagani, home",
     mainNav: "Main",
     footerNav: "Footer",
     openMenu: "Open menu",
@@ -31,9 +31,8 @@ const en = {
   },
 
   common: {
-    // The PDF is the Portuguese résumé; say so rather than surprise anyone.
-    resume: "Resume (PT)",
-    downloadResume: "Download resume (PT)",
+    resume: "Resume",
+    downloadResume: "Download resume",
     talk: "Talk to me",
     projects: "Projects",
     allProjects: "All projects",
@@ -42,7 +41,7 @@ const en = {
   location: "São Paulo, Brazil",
   phone: "+55 11 94749-8366",
   objective:
-    "I'm interested in roles in strategic planning, sales planning and CRM — where business decisions are backed by data, not just reported by it.",
+    "My focus is CRM, sales planning and strategic planning, where business decisions are backed by data, not just reported by it. I'm also interested in data science and analytics engineering.",
 
   hero: {
     eyebrow: "CRM Analyst · Itaú Unibanco",
@@ -50,7 +49,7 @@ const en = {
     lineTwo: "has a queue.",
     lineThree: "I write the rule that orders it.",
     lede:
-      "I build the business-portfolio prioritization engines at Itaú: I model the rules in SQL, orchestrate the pipelines in Python and design the criteria with the business teams. The result lands on the screen of whoever is talking to the client — not in a slide deck.",
+      "I build the business-portfolio prioritization engines at Itaú: I model the rules in SQL, orchestrate the pipelines in Python and design the criteria with the business teams. The result lands on the screen of whoever is talking to the client, not in a slide deck.",
     stats: [
       { value: "B2B", label: "Segment" },
       { value: "SQL", label: "Where the rule lives" },
@@ -64,7 +63,7 @@ const en = {
     kicker: "Stance",
     title: "A report is not a decision.",
     body:
-      "Data that only describes the past is expensive and comfortable. What moves the number is the rule that ships to production and reorders the day of whoever sells. That's where I work — between the business team and the query.",
+      "Data that only describes the past is expensive and comfortable. What moves the number is the rule that ships to production and reorders the day of whoever sells. I work right there, between the business team and the query.",
     points: [
       {
         title: "The rule comes before the dashboard",
@@ -74,7 +73,7 @@ const en = {
       {
         title: "Criteria get negotiated, not guessed",
         text:
-          "Recency weight, revenue potential, risk, coverage. Every one of those cuts is a conversation with whoever owns the portfolio — and only becomes a SQL clause once it's agreed.",
+          "Recency weight, revenue potential, risk, coverage. Every one of those cuts is a conversation with whoever owns the portfolio, and only becomes a SQL clause once it's agreed.",
       },
       {
         title: "End to end, or it isn't mine",
@@ -91,7 +90,7 @@ const en = {
       {
         title: "Raw portfolio",
         text:
-          "Thousands of companies arrive with no hierarchy at all. Every client looks equally urgent — which is the same as saying none of them is.",
+          "Thousands of companies arrive with no hierarchy at all. Every client looks equally urgent, which is the same as saying none of them is.",
       },
       {
         title: "The rule kicks in",
@@ -153,7 +152,7 @@ const en = {
     kicker: "Work",
     title: "Four problems about ordering things",
     lede:
-      "After-sales, wealth, orbit, lab. The domain changes; the question stays: what deserves attention first?",
+      "After-sales, wealth, space weather, lab. The domain changes; the question stays: what deserves attention first?",
   },
 
   toolbox: {
@@ -164,7 +163,7 @@ const en = {
       "Dados & Cloud": { label: "Data & Cloud", note: "Where the work actually happens today." },
       Linguagens: { label: "Languages", note: "What I read and write without checking the docs." },
       "Back-end": { label: "Back-end", note: "APIs, services and the layer that holds the data." },
-      "Front-end": { label: "Front-end", note: "Where I came from — still my tool when data needs a screen." },
+      "Front-end": { label: "Front-end", note: "Where I came from, and still my tool when data needs a screen." },
       Ferramentas: { label: "Tools", note: "Versioning, automation and whatever runs on its own." },
     },
   },
@@ -178,13 +177,14 @@ const en = {
     kicker: "About",
     title: "I started out wanting to build screens. I stayed for the decision behind them.",
     paragraphs: [
-      "I got into programming at 14 through a Python course, and spent the following years building applications: front-end, back-end, APIs, databases. It was a good path — but at some point it became clear that what kept me up at night wasn't the interface. It was the rule deciding what it should show first.",
-      "Today, at Itaú, that's literally the job: modeling in SQL, orchestrating in Python and negotiating with the business teams the criterion that sets the call order for an entire business portfolio. It's a boundary role — half engineering, half conversation — and it's exactly where I want to be.",
-      "Off the clock, I run my own data projects on financial markets, take part in volunteer projects and play tennis on weekends — usually badly, but with conviction.",
+      "I got into programming at 14 through a Python course, and spent the following years building applications: front-end, back-end, APIs, databases. It was a good path, but at some point it became clear that what kept me up at night wasn't the interface. It was the rule deciding what it should show first.",
+      "Today, at Itaú, that's literally the job: modeling in SQL, orchestrating in Python and negotiating with the business teams the criterion that sets the call order for an entire business portfolio. It's a boundary role, half engineering and half conversation, and it's exactly where I want to be.",
+      "That hybrid profile also draws me toward data science and analytics engineering. They aren't my focus, but they're areas I study and move through comfortably: modeling the base, testing a hypothesis and explaining the result to whoever will decide with it.",
+      "Off the clock, I run my own data projects on financial markets and play tennis on weekends, usually badly but with conviction. I also volunteer with Impactação Social: every month we assemble and deliver food baskets to families in need.",
     ],
     educationLabel: "Education",
     course: "Software Engineering",
-    semester: "6th semester",
+    semester: "7th semester",
     languagesLabel: "Languages",
     languages: { pt: "Portuguese", en: "English", fr: "French" },
     levels: { native: "Native", advanced: "Advanced", basic: "Basic" },
@@ -211,7 +211,7 @@ const en = {
     all: "All",
     sortLabel: "Order",
     sortGroup: "Sort projects",
-    sorts: { recent: "Recent", az: "A–Z" },
+    sorts: { recent: "Recent", az: "A-Z" },
     listTitle: "Project list",
     count: (n) => (n === 1 ? "1 project shown" : `${n} projects shown`),
     empty: "Nothing here with this filter.",
@@ -232,7 +232,7 @@ const en = {
       prev: "Previous image",
       next: "Next image",
       goTo: (i) => `Go to image ${i}`,
-      alt: (name, i, n) => `${name} — image ${i} of ${n}`,
+      alt: (name, i, n) => `${name}, image ${i} of ${n}`,
     },
   },
 
@@ -249,13 +249,13 @@ const en = {
     errors: {
       name: "I need to know who I'm talking to.",
       email: "That email doesn't look valid.",
-      message: "Write at least one sentence — I promise to read it.",
+      message: "Write at least one sentence. I promise to read it.",
     },
     send: "Send message",
     sending: "Sending",
     copy: "Copy email",
     copied: "Email copied",
-    sent: "Message sent. I'll reply as soon as I can — usually the same day.",
+    sent: "Message sent. I'll reply as soon as I can, usually the same day.",
     failed: "Something went wrong while sending. Reach me directly at",
     baseLabel: "Based in",
     remote: "Open to remote and hybrid",

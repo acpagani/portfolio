@@ -208,7 +208,7 @@ export default function PriorityEngine() {
 
                   <span className="relative flex h-7 w-7 items-center justify-center rounded border border-lineStrong font-mono text-xs">
                     <span className="pe-idle absolute text-muted opacity-0" aria-hidden="true">
-                      —
+                      ·
                     </span>
                     <span className="pe-rank text-azure">{r.rank}</span>
                   </span>

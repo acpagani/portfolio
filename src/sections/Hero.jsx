@@ -19,7 +19,7 @@ const SUPPORTING = [".hero-eyebrow", ".hero-lede", ".hero-stat", ".hero-cta", ".
 export default function Hero() {
   const root = useRef(null);
   const headline = useRef(null);
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const hero = t.hero;
 
   useGSAP(
@@ -146,7 +146,7 @@ export default function Hero() {
           <dl className="flex flex-wrap gap-x-8 gap-y-5 lg:col-span-5 lg:col-start-8 lg:flex-nowrap lg:justify-end">
             {hero.stats.map((s) => (
               <div key={s.label} className="hero-stat flex min-w-0 flex-col gap-1">
-                <dt className="label order-2 whitespace-nowrap">{s.label}</dt>
+                <dt className="label order-2 whitespace-nowrap lg:whitespace-normal">{s.label}</dt>
                 <dd className="order-1 font-display text-2xl leading-none text-paper">
                   {s.value}
                 </dd>
@@ -169,7 +169,7 @@ export default function Hero() {
           </Action>
           <Action
             className="hero-cta"
-            href={profile.resume}
+            href={profile.resume[lang]}
             download
             variant="quiet"
             icon={<FaArrowDown className="h-3 w-3" />}
